@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="mb-3">📚 Тесты</h2>
+
+<div class="row">
+{% for test in tests %}
+    <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body">
+                <h5 class="card-title">{{ test[1] }}</h5>
+                <a href="/test/{{ test[0] }}" class="btn btn-primary">Пройти</a>
+            </div>
+        </div>
+    </div>
+{% endfor %}
+</div>
+
+{% endblock %}

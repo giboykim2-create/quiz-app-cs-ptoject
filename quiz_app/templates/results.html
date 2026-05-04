@@ -1,0 +1,19 @@
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th>
+        <th>Пользователь</th>
+        <th>Test ID</th>
+        <th>Score</th>
+        <th>Total</th>
+    </tr>
+
+    {% for r in results %}
+    <tr>
+        <td>{{ r[0] }}</td>
+        <td>{{ r[1] }}</td>
+        <td>{{ r[2] }}</td>
+        <td>{{ r[3] }}</td>
+        <td>{{ r[4] }}</td>
+    </tr>
+    {% endfor %}
+</table>

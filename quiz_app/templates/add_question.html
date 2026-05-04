@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>➕ Добавить вопрос</h2>
+
+<form method="post">
+
+<input class="form-control mb-2" name="question" placeholder="Вопрос">
+
+<input class="form-control mb-2" name="option1" placeholder="Ответ 1">
+<input class="form-control mb-2" name="option2" placeholder="Ответ 2">
+<input class="form-control mb-2" name="option3" placeholder="Ответ 3">
+<input class="form-control mb-2" name="option4" placeholder="Ответ 4">
+
+<h5>Правильный ответ:</h5>
+
+<label><input type="radio" name="correct" value="1"> 1</label><br>
+<label><input type="radio" name="correct" value="2"> 2</label><br>
+<label><input type="radio" name="correct" value="3"> 3</label><br>
+<label><input type="radio" name="correct" value="4"> 4</label><br><br>
+
+<button class="btn btn-success w-100">Добавить вопрос</button>
+
+</form>
+
+<a href="/" class="btn btn-secondary mt-3 w-100">Готово</a>
+
+{% endblock %}
